@@ -1,15 +1,15 @@
-# Uptime Kuma 2.5.12 — ReadyStack release `2.5.12-CE-ubuntu24.04-r4`
+# Uptime Kuma 2.5.12 — ReadyStack release `2.5.12-CE-ubuntu24.04-r5`
 
-Generated 2026-11-27 from this release's build records and strategy. Statements that come from a single record name it in brackets; the others come from this release's strategy and build log.
+Generated 2026-12-01 from this release's build records and strategy. Statements that come from a single record name it in brackets; the others come from this release's strategy and build log.
 
 ## Release
 
-- **Image:** `readystack/uptimekuma:2.5.12-CE-ubuntu24.04-r4` (linux/amd64). Index digest `sha256:3df2b214a150a365d632d060217d2c67878c7227166ccdbfae74e272ed3ffe01` [`docs/provenance/LOCKED_DIGEST.txt`].
-- **Image manifest digest:** `sha256:965faaaa3925ca466de6a204a7a8a5cddeede30e16630416353dee2ed81d2546` [`TARGET_DIGEST.txt`].
+- **Image:** `readystack/uptimekuma:2.5.12-CE-ubuntu24.04-r5` (linux/amd64). Index digest `sha256:79c2e237d4964b4c7f5b9f493a51ee94ed617acda933a34c9762c9b8df55f354` [`docs/provenance/LOCKED_DIGEST.txt`].
+- **Image manifest digest:** `sha256:49f8da5cd460ac3fda4fd04aa560e90f94e6713f6c423d97b2df112c7512574b` [`TARGET_DIGEST.txt`].
 - **Upstream:** Uptime Kuma 2.5.12 built from source at `2.5.12` of https://github.com/louislam/uptime-kuma — upstream notes: https://github.com/louislam/uptime-kuma/releases/tag/2.5.12 [`docs/provenance/BUILD_RECIPE.json`].
 - **Base image:** `ubuntu:24.04`; runtime user `uptimekuma`.
 - **Build:** `source-rebuild-node`, built offline with `--network=none`.
-- **Supersedes:** ReadyStack release `2.5.12-CE-ubuntu24.04-r3`.
+- **Supersedes:** ReadyStack release `2.5.12-CE-ubuntu24.04-r4`.
 
 ## What changed in this release
 
@@ -25,18 +25,20 @@ Generated 2026-11-27 from this release's build records and strategy. Statements 
   - `nodemailer` at least `10.0.6` (shipped: `10.0.6`)
   - `protobufjs` at least `7.6.1` (shipped: `7.6.1`)
   - `tar` at least `7.5.21` (shipped: `7.5.21`)
-- Uptime Kuma 2.5.12 is unchanged from the release this supersedes (2.5.12-CE-ubuntu24.04-r3); this release rebuilds it. Changes: libgssapi-krb5-2 moves from 1.20.1-6ubuntu2.10 to 1.20.1-6ubuntu2.12 (USN-9202-1); libk5crypto3 moves from 1.20.1-6ubuntu2.10 to 1.20.1-6ubuntu2.12 (USN-9202-1); libkrb5-3 moves from 1.20.1-6ubuntu2.10 to 1.20.1-6ubuntu2.12 (USN-9202-1); libkrb5support0 moves from 1.20.1-6ubuntu2.10 to 1.20.1-6ubuntu2.12 (USN-9202-1). Settings, ports and data volumes are those of 2.5.12-CE-ubuntu24.04-r3: replace the container with this image on the same volumes.
+  - `cross-spawn` at least `7.1.0` (shipped: `7.1.0`)
+  - `engine.io` at least `6.6.12` (shipped: `6.6.12`)
+- Uptime Kuma 2.5.12 is unchanged from the release this supersedes (2.5.12-CE-ubuntu24.04-r4); this release rebuilds it. Changes: cross-spawn moves from 7.0.6 to 7.1.0 (GHSA-ghv9-86vm-4v8m); engine.io moves from 6.6.11 to 6.6.12 (GHSA-v775-f652-7rv6). Settings, ports and data volumes are those of 2.5.12-CE-ubuntu24.04-r4: replace the container with this image on the same volumes.
 
-## Security status at release (measured 2026-11-27)
+## Security status at release (measured 2026-12-01)
 
 - **Docker Scout:** 0 fixable critical/high vulnerabilities; runs as `uptimekuma` (non-root); SBOM + provenance attestations present (SPDX SBOM + SLSA v1) [`docs/provenance/SCOUT_VERDICT.json`].
 - **OSV cross-check:** no fixable critical/high vulnerability beyond Docker Scout's findings.
-- **Signature:** cosign signature verified by ReadyStack's release gate before publishing; check it yourself with `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/uptimekuma:2.5.12-CE-ubuntu24.04-r4` (signatures are recorded in the public Sigstore transparency log).
+- **Signature:** cosign signature verified by ReadyStack's release gate before publishing; check it yourself with `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/uptimekuma:2.5.12-CE-ubuntu24.04-r5` (signatures are recorded in the public Sigstore transparency log).
 - **ReadyStack release check at release:** passed (ReadyStack's own test, not a Docker Scout grade). Vulnerabilities are disclosed every day and the image never changes, so it is re-checked daily, beside Docker Scout's own dated grade, at https://readystack.dev/queue.
 
 ## Reproducibility
 
-Rebuilds offline from this archive to the identical image digest `sha256:965faaaa3925ca466de6a204a7a8a5cddeede30e16630416353dee2ed81d2546`: run `./BUILD_OFFLINE.sh`, then `./VERIFY_OFFLINE.sh` (add `--online` to confirm the Docker Hub tag holds the same digest). Before publishing, ReadyStack rebuilt the kit with `./BUILD_OFFLINE.sh` and compared the result with the published digest [`docs/provenance/REPRO_VERIFICATION.json`], then ran `./BUILD_OFFLINE.sh` and `./VERIFY_OFFLINE.sh` from this archive (without `--online`).
+Rebuilds offline from this archive to the identical image digest `sha256:49f8da5cd460ac3fda4fd04aa560e90f94e6713f6c423d97b2df112c7512574b`: run `./BUILD_OFFLINE.sh`, then `./VERIFY_OFFLINE.sh` (add `--online` to confirm the Docker Hub tag holds the same digest). Before publishing, ReadyStack rebuilt the kit with `./BUILD_OFFLINE.sh` and compared the result with the published digest [`docs/provenance/REPRO_VERIFICATION.json`], then ran `./BUILD_OFFLINE.sh` and `./VERIFY_OFFLINE.sh` from this archive (without `--online`).
 
 ## Validation
 
@@ -46,14 +48,14 @@ Rebuilds offline from this archive to the identical image digest `sha256:965faaa
 
 ## Known issues
 
-- None found (reviewed by held semantic review (Claude) on 2026-11-27).
+- None found (reviewed by held semantic review (Claude) on 2026-12-01).
 
 ## Verify this archive
 
 ```
 sha256sum -c CHECKSUMS.sha256
 ./BUILD_OFFLINE.sh && ./VERIFY_OFFLINE.sh --online
-cosign verify --key https://readystack.dev/keys/cosign.pub readystack/uptimekuma:2.5.12-CE-ubuntu24.04-r4
+cosign verify --key https://readystack.dev/keys/cosign.pub readystack/uptimekuma:2.5.12-CE-ubuntu24.04-r5
 ```
 
 ReadyStack records every signature in the public Sigstore transparency log (Rekor), so the command needs no extra flags.

@@ -32,7 +32,7 @@
     }
   ],
   "build_method": "source-rebuild-node",
-  "chain_id": 1292,
+  "chain_id": 1319,
   "dep_bumps": [
     {
       "module": "@azure/msal-node",
@@ -83,6 +83,16 @@
       "module": "tar",
       "to": "7.5.21",
       "why": "verdict: tar None -> 7.5.21"
+    },
+    {
+      "module": "cross-spawn",
+      "to": "7.1.0",
+      "why": "GHSA-ghv9-86vm-4v8m: cross-spawn 7.0.6 -> 7.1.0"
+    },
+    {
+      "module": "engine.io",
+      "to": "6.6.12",
+      "why": "GHSA-v775-f652-7rv6: engine.io 6.6.11 -> 6.6.12"
     }
   ],
   "expected_residuals": [],
@@ -141,9 +151,9 @@
       "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD": "1",
       "PUPPETEER_SKIP_DOWNLOAD": "1"
     },
-    "source_date_epoch": 1795672796,
+    "source_date_epoch": 1796104719,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 2.5.12-CE-ubuntu24.04-r4 was cut (2026-11-26T05:59:56Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 5aa5dec425f8, dated 2026-11-17T15:14:50Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 2.5.12-CE-ubuntu24.04-r5 was cut (2026-12-01T05:58:39Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 5aa5dec425f8, dated 2026-11-17T15:14:50Z (source.commit_epoch)."
   },
   "version": "2.5.12"
 }
