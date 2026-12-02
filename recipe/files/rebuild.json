@@ -16,8 +16,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796162381,
-    "tree_hash": "sha256:d816a0215d424800b33da46a8dd0617922cb2ad5daee13a1814e150b4050af4c"
+    "source_date_epoch": 1796176895,
+    "tree_hash": "sha256:7f1b911456b7ad345e24872b09a301adc5350b0d73dd59286813814f84c71f9e"
   },
   "probe": {
     "http_path": "/api/entry-page",
@@ -26,8 +26,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:d6103471fa23c5d4a462583c41cac76870f52313570328ee35bee091316a0df5",
-    "image_manifest_digest": "sha256:be3374af7b36a40f5778174664aa3d0ad9861257f7821cb59c6ad9887bdde6b9",
-    "name": "docker.io/readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r1"
+    "config_digest": "sha256:5cdec12810c701f1687fd72b58b76725b9039ffe939c96d9731205d33bef646c",
+    "image_manifest_digest": "sha256:d3e2cef50d7a446158fd4e2dfe6cf47cca5aae9f4cb08c544d5fa59970db6e58",
+    "name": "docker.io/readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r2"
   }
 }

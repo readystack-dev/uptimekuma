@@ -32,7 +32,7 @@
     }
   ],
   "build_method": "source-rebuild-node",
-  "chain_id": 1329,
+  "chain_id": 1331,
   "dep_bumps": [
     {
       "module": "@azure/msal-node",
@@ -66,8 +66,8 @@
     },
     {
       "module": "lodash",
-      "to": "4.18.0",
-      "why": "verdict: lodash None -> 4.18.0"
+      "to": "4.18.1",
+      "why": "lodash 4.18.0 (the 12-01 verdict's first fix) is deprecated on npm ('Bad release. Please use lodash@4.17.21') and OSV lists GHSA-f23m-r3pf-42rh (moderate) against it; 4.18.1 (2026-04-01) is the release after it with no OSV advisory, the floor 2.5.12 carried before the 12-01 retarget dropped it"
     },
     {
       "module": "minimatch",
@@ -91,8 +91,8 @@
     },
     {
       "module": "tar",
-      "to": "7.5.21",
-      "why": "verdict: tar None -> 7.5.21"
+      "to": "8.0.2",
+      "why": "GHSA-3wwj-8j6r-q339, GHSA-4pf9-5fpx-xmr6, GHSA-7c32-79xj-j3jp, GHSA-ffhw-4r4q-5cwv \u2026: tar 7.5.21 -> 8.0.2 (was 7.5.21)"
     },
     {
       "module": "ws",
@@ -131,6 +131,7 @@
     "commit": "949f45d0deb5a2d16631e8b4cf1c3e0ac25a8b05",
     "commit_epoch": 1796106553,
     "install_cmd": "npm ci",
+    "native_addons_from_source": true,
     "native_build_packages": [
       "python3",
       "make",
@@ -156,9 +157,9 @@
       "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD": "1",
       "PUPPETEER_SKIP_DOWNLOAD": "1"
     },
-    "source_date_epoch": 1796162381,
+    "source_date_epoch": 1796176895,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 2.5.13-CE-ubuntu24.04-r1 was cut (2026-12-01T21:59:41Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 949f45d0deb5, dated 2026-12-01T06:29:13Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 2.5.13-CE-ubuntu24.04-r2 was cut (2026-12-02T02:01:35Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 949f45d0deb5, dated 2026-12-01T06:29:13Z (source.commit_epoch)."
   },
   "version": "2.5.13"
 }

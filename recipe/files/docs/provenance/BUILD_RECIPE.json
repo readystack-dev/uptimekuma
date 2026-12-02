@@ -1,7 +1,7 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "uptimekuma",
-  "image": "readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r1",
+  "image": "readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r2",
   "build_method": "source-rebuild-node",
   "source": {
     "repo": "https://github.com/louislam/uptime-kuma",
@@ -28,6 +28,8 @@
       "g++",
       "pkg-config"
     ],
+    "native_addons_from_source": true,
+    "_native_addons_note": "node-pre-gyp compiles @louislam/sqlite3 from its source in the vendor stage instead of downloading louislam/node-sqlite3's prebuilt napi-v6-linux-x64 binary (chain 1331, 2026-12-02). The tar floor 8.0.2 (dep_bumps, every copy) broke the download path: node-pre-gyp 1.0.11's install unpacks the download with tar.extract({cwd, strip, onentry}) piped from the response, a streaming call tar 8 removed (\"TypeError: extract needs input or file\"); 2.0.3, the newest node-pre-gyp, makes the same call. The source build never reaches it, and sqlite3's own deps/extract.js (tar.extract({sync, file, cwd}) on the bundled SQLite amalgamation) works under tar 8.0.2. At run time nothing in the production tree calls tar: sqlite3 loads its binding through node-pre-gyp's find(), and uptime-kuma's own tar users (extra/download-dist.js, extra/release/lib.mjs) are setup and release scripts the image never runs.",
     "skip_download_env": {
       "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD": "1",
       "PUPPETEER_SKIP_DOWNLOAD": "1",
@@ -35,8 +37,8 @@
       "NPM_CONFIG_FUND": "false",
       "NPM_CONFIG_AUDIT": "false"
     },
-    "source_date_epoch": 1796162381,
-    "source_date_epoch_provenance": "the time release 2.5.13-CE-ubuntu24.04-r1 was cut (2026-12-01T21:59:41Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 949f45d0deb5, dated 2026-12-01T06:29:13Z (source.commit_epoch).",
+    "source_date_epoch": 1796176895,
+    "source_date_epoch_provenance": "the time release 2.5.13-CE-ubuntu24.04-r2 was cut (2026-12-02T02:01:35Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 949f45d0deb5, dated 2026-12-01T06:29:13Z (source.commit_epoch).",
     "commit": "949f45d0deb5a2d16631e8b4cf1c3e0ac25a8b05",
     "source_date_epoch_basis": "release-cut",
     "commit_epoch": 1796106553
