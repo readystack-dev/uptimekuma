@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:49f8da5cd460ac3fda4fd04aa560e90f94e6713f6c423d97b2df112c7512574b
-config_digest=sha256:e7bf7ad5c31a15bbd4905071f831cbb91db09a8c09e9f835988794903ae5e1b0
-tag=readystack/uptimekuma:2.5.12-CE-ubuntu24.04-r5
+image_manifest_digest=sha256:be3374af7b36a40f5778174664aa3d0ad9861257f7821cb59c6ad9887bdde6b9
+config_digest=sha256:d6103471fa23c5d4a462583c41cac76870f52313570328ee35bee091316a0df5
+tag=readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r1
 probe_port=3001
 probe_path=/api/entry-page
 probe_timeout=180

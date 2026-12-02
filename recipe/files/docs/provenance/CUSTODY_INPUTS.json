@@ -2,8 +2,8 @@
   "schema": "kitforge.custody_inputs.v1",
   "slug": "uptimekuma",
   "repo": "https://github.com/louislam/uptime-kuma",
-  "ref": "2.5.12",
-  "commit": "5aa5dec425f8a955b54e150636979a6927745ec5",
+  "ref": "2.5.13",
+  "commit": "949f45d0deb5a2d16631e8b4cf1c3e0ac25a8b05",
   "edition": "CE",
   "ce_audit": {
     "ce_only": true,

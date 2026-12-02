@@ -32,7 +32,7 @@
     }
   ],
   "build_method": "source-rebuild-node",
-  "chain_id": 1319,
+  "chain_id": 1329,
   "dep_bumps": [
     {
       "module": "@azure/msal-node",
@@ -43,6 +43,16 @@
       "module": "@grpc/grpc-js",
       "to": "1.13.6",
       "why": "verdict: @grpc/grpc-js None -> 1.13.6"
+    },
+    {
+      "module": "cross-spawn",
+      "to": "7.1.0",
+      "why": "verdict: cross-spawn None -> 7.1.0"
+    },
+    {
+      "module": "engine.io",
+      "to": "6.6.12",
+      "why": "verdict: engine.io None -> 6.6.12"
     },
     {
       "module": "glob",
@@ -62,7 +72,7 @@
     {
       "module": "minimatch",
       "to": "10.2.3",
-      "why": "verdict: minimatch 10.2.1 -> 10.2.3 (chain 1021 verdict 2026-11-17 19:52: 2 fixable C/H left on 10.2.1)"
+      "why": "GHSA-7r86-cg39-jmmj (CVE-2026-27903) and GHSA-23c5-xmqv-rm74 (CVE-2026-27904), both high: minimatch 10.2.1 -> 10.2.3, the lowest 10.2 release OSV lists without them (chain 1329's verdict, 2026-12-02; the earlier floor 10.2.1 came from the 12-01 verdict). Every 10.2 release through 10.2.6 still carries two moderate advisories, GHSA-c859-jr93-m5j4 and GHSA-g3hv-75wg-m249."
     },
     {
       "module": "mysql2",
@@ -85,14 +95,9 @@
       "why": "verdict: tar None -> 7.5.21"
     },
     {
-      "module": "cross-spawn",
-      "to": "7.1.0",
-      "why": "GHSA-ghv9-86vm-4v8m: cross-spawn 7.0.6 -> 7.1.0"
-    },
-    {
-      "module": "engine.io",
-      "to": "6.6.12",
-      "why": "GHSA-v775-f652-7rv6: engine.io 6.6.11 -> 6.6.12"
+      "module": "ws",
+      "to": "8.23.0",
+      "why": "verdict: ws None -> 8.23.0"
     }
   ],
   "expected_residuals": [],
@@ -123,8 +128,8 @@
       "npm run build"
     ],
     "builder_image": "ubuntu:24.04",
-    "commit": "5aa5dec425f8a955b54e150636979a6927745ec5",
-    "commit_epoch": 1794928490,
+    "commit": "949f45d0deb5a2d16631e8b4cf1c3e0ac25a8b05",
+    "commit_epoch": 1796106553,
     "install_cmd": "npm ci",
     "native_build_packages": [
       "python3",
@@ -142,7 +147,7 @@
       "node -e \"const p=require('./package.json');const F={'ws':'8.21.3','axios':'0.34.0','compression':'1.8.2'};const v=s=>(String(s).match(/\\d+(\\.\\d+)*/)||['0'])[0].split('.').map(Number);const lt=(a,b)=>{for(let i=0;i<3;i++){if((a[i]||0)!==(b[i]||0))return (a[i]||0)<(b[i]||0);}return false;};for(const k in F){const c=(p.dependencies||{})[k];if(!c)continue;const a=v(c),b=v(F[k]);if(a[0]===b[0]&&lt(a,b)){p.dependencies[k]=F[k];console.log('direct floor '+k+': '+c+' -> '+F[k]);}else console.log('direct floor '+k+': '+c+' kept');}require('fs').writeFileSync('package.json',JSON.stringify(p,null,2));\""
     ],
     "prune_cmd": "npm prune --omit=dev",
-    "ref": "2.5.12",
+    "ref": "2.5.13",
     "repo": "https://github.com/louislam/uptime-kuma",
     "skip_download_env": {
       "CYPRESS_INSTALL_BINARY": "0",
@@ -151,9 +156,9 @@
       "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD": "1",
       "PUPPETEER_SKIP_DOWNLOAD": "1"
     },
-    "source_date_epoch": 1796104719,
+    "source_date_epoch": 1796162381,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 2.5.12-CE-ubuntu24.04-r5 was cut (2026-12-01T05:58:39Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 5aa5dec425f8, dated 2026-11-17T15:14:50Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 2.5.13-CE-ubuntu24.04-r1 was cut (2026-12-01T21:59:41Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 949f45d0deb5, dated 2026-12-01T06:29:13Z (source.commit_epoch)."
   },
-  "version": "2.5.12"
+  "version": "2.5.13"
 }
