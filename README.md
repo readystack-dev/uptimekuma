@@ -6,13 +6,13 @@
 
 # Uptime Kuma: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r2`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r3`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [2.5.13-CE-ubuntu24.04-r2](https://github.com/readystack-dev/uptimekuma/releases/tag/2.5.13-CE-ubuntu24.04-r2)
-- Image: [`docker.io/readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r2`](https://hub.docker.com/r/readystack/uptimekuma/tags), manifest digest `sha256:d3e2cef50d7a446158fd4e2dfe6cf47cca5aae9f4cb08c544d5fa59970db6e58`
+- Release: [2.5.13-CE-ubuntu24.04-r3](https://github.com/readystack-dev/uptimekuma/releases/tag/2.5.13-CE-ubuntu24.04-r3)
+- Image: [`docker.io/readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r3`](https://hub.docker.com/r/readystack/uptimekuma/tags), manifest digest `sha256:65dadb3512da7260558ffd8a862616aeedc9b0f99312b98ecc8b3cb6e9ddd0d0`
 - Product page: https://readystack.dev/products/uptimekuma
 - Source and build recipe: https://readystack.dev/products/uptimekuma/recipe
-- Build trail: https://readystack.dev/products/uptimekuma/trail/2.5.13-CE-ubuntu24.04-r2
+- Build trail: https://readystack.dev/products/uptimekuma/trail/2.5.13-CE-ubuntu24.04-r3
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=uptimekuma
 
 ## The image
@@ -31,12 +31,12 @@ From the upstream project's own description: https://github.com/louislam/uptime-
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-02 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-03 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
   - Docker Scout counts 99 packages with copyleft licences (GPL, LGPL, MPL), 98 of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`uptimekuma`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-02; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-12-03; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/uptimekuma.
@@ -45,7 +45,7 @@ Uptime Kuma is distributed under its upstream licence (MIT); the kit contains up
 
 ## Download
 
-From the [2.5.13-CE-ubuntu24.04-r2 release](https://github.com/readystack-dev/uptimekuma/releases/tag/2.5.13-CE-ubuntu24.04-r2): `ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r2.tar.gz` (253.0 MB), SHA-256 `b275ba88b2fc42762d571cdee506ead07a8d4c6b59acda762927392850e40cbf`.
+From the [2.5.13-CE-ubuntu24.04-r3 release](https://github.com/readystack-dev/uptimekuma/releases/tag/2.5.13-CE-ubuntu24.04-r3): `ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r3.tar.gz` (250.3 MB), SHA-256 `de8c6b535e49c50f69d7ac720698beabbd076b8f1c5951b2566a8bcb7d5ffb45`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +57,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r2.rebuild.json.sigstore ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r2.rebuild.json
+  --bundle ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r3.rebuild.json.sigstore ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r3.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r2.tar.gz
-cd 2.5.13-CE-ubuntu24.04-r2
+tar -xpzf ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r3.tar.gz
+cd 2.5.13-CE-ubuntu24.04-r3
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r2.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r3.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
