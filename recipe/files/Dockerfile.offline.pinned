@@ -18,7 +18,7 @@ RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
     rm -rf /var/lib/apt/lists/* \
            /var/log/dpkg.log /var/log/alternatives.log /var/log/apt /var/cache/ldconfig/aux-cache /var/cache/fontconfig
 COPY --from=nodedist /opt/node/ /usr/local/
-ARG SOURCE_DATE_EPOCH=1796194319
+ARG SOURCE_DATE_EPOCH=1796464847
 RUN node --version && groupadd -r uptimekuma && useradd -r -g uptimekuma -d /app -m uptimekuma && \
     : "${SOURCE_DATE_EPOCH:?SOURCE_DATE_EPOCH must be set for a reproducible build}" && \
     sed -ri "s/^([^:]*:[^:]*):[0-9]*:/\1:$((SOURCE_DATE_EPOCH/86400)):/" /etc/shadow && \
@@ -28,7 +28,7 @@ RUN mkdir -p /app/data && chown -R uptimekuma:uptimekuma /app/data
 LABEL org.opencontainers.image.title="Uptime Kuma"
 LABEL org.opencontainers.image.source="https://github.com/readystack-dev/uptimekuma"
 LABEL org.opencontainers.image.licenses="MIT"
-LABEL org.opencontainers.image.version="2.5.13-CE-ubuntu24.04-r3"
+LABEL org.opencontainers.image.version="2.5.13-CE-ubuntu24.04-r4"
 LABEL org.opencontainers.image.description="Uptime Kuma monitors service availability and sends alerts when outages occur. This self-contained application tracks status without requiring external databases or complex infrastructure."
 LABEL org.opencontainers.image.revision="949f45d0deb5a2d16631e8b4cf1c3e0ac25a8b05"
 LABEL readystack.upstream.source="https://github.com/louislam/uptime-kuma"
