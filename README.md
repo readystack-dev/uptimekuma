@@ -2,17 +2,15 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fuptimekuma-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/uptimekuma) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/uptimekuma)](https://hub.docker.com/r/readystack/uptimekuma) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/uptimekuma) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fuptimekuma-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/uptimekuma) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/uptimekuma)](https://hub.docker.com/r/readystack/uptimekuma)
 
 # Uptime Kuma: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r4`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r5`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [2.5.13-CE-ubuntu24.04-r4](https://github.com/readystack-dev/uptimekuma/releases/tag/2.5.13-CE-ubuntu24.04-r4)
-- Image: [`docker.io/readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r4`](https://hub.docker.com/r/readystack/uptimekuma/tags), manifest digest `sha256:8f226743a5058c02e25b20fb371bf1f4cbae3638a5eff0947ea1bb99ca071b42`
+- Release: [2.5.13-CE-ubuntu24.04-r5](https://github.com/readystack-dev/uptimekuma/releases/tag/2.5.13-CE-ubuntu24.04-r5)
+- Image: [`docker.io/readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r5`](https://hub.docker.com/r/readystack/uptimekuma/tags), manifest digest `sha256:4961683e8c91fa3901edcdbbd43fb94a005005fc2210a9a60de5ed8dab2b7fb3`
 - Product page: https://readystack.dev/products/uptimekuma
-- Source and build recipe: https://readystack.dev/products/uptimekuma/recipe
-- Build trail: https://readystack.dev/products/uptimekuma/trail/2.5.13-CE-ubuntu24.04-r4
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=uptimekuma
 
 ## The image
@@ -29,23 +27,11 @@ A typical use: A small agency hosts websites for its clients. Uptime Kuma checks
 
 From the upstream project's own description: https://github.com/louislam/uptime-kuma.
 
-## This release
-
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-05 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
-  - Docker Scout counts 99 packages with copyleft licences (GPL, LGPL, MPL), 98 of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
-- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
-- Runs as a non-root user (`uptimekuma`).
-- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-05; the rebuilt image digest is the published one.
-- Base: Ubuntu 24.04.
-
-The current grade, measured again every day, is on https://readystack.dev/products/uptimekuma.
-
 Uptime Kuma is distributed under its upstream licence (MIT); the kit contains upstream's source under that licence, and each vendored component under its own.
 
 ## Download
 
-From the [2.5.13-CE-ubuntu24.04-r4 release](https://github.com/readystack-dev/uptimekuma/releases/tag/2.5.13-CE-ubuntu24.04-r4): `ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r4.tar.gz` (250.3 MB), SHA-256 `fc07409f6c6134d54990de604b01c9655bf54d11a8de6ca6e415804a3f98ed3f`.
+From the [2.5.13-CE-ubuntu24.04-r5 release](https://github.com/readystack-dev/uptimekuma/releases/tag/2.5.13-CE-ubuntu24.04-r5): `ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r5.tar.gz` (253.1 MB), SHA-256 `4d1c3772c120dcbfb742f505cbce3b8c98b6aeb8ae0a625cfa433bedb05699dc`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +43,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r4.rebuild.json.sigstore ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r4.rebuild.json
+  --bundle ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r5.rebuild.json.sigstore ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r5.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r4.tar.gz
-cd 2.5.13-CE-ubuntu24.04-r4
+tar -xpzf ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r5.tar.gz
+cd 2.5.13-CE-ubuntu24.04-r5
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r4.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-uptimekuma-2.5.13-CE-ubuntu24.04-r5.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 

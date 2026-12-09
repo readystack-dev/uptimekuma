@@ -1,7 +1,7 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "uptimekuma",
-  "image": "readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r4",
+  "image": "readystack/uptimekuma:2.5.13-CE-ubuntu24.04-r5",
   "build_method": "source-rebuild-node",
   "source": {
     "repo": "https://github.com/louislam/uptime-kuma",
@@ -37,8 +37,8 @@
       "NPM_CONFIG_FUND": "false",
       "NPM_CONFIG_AUDIT": "false"
     },
-    "source_date_epoch": 1796464847,
-    "source_date_epoch_provenance": "the time release 2.5.13-CE-ubuntu24.04-r4 was cut (2026-12-05T10:00:47Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 949f45d0deb5, dated 2026-12-01T06:29:13Z (source.commit_epoch).",
+    "source_date_epoch": 1796781657,
+    "source_date_epoch_provenance": "the time release 2.5.13-CE-ubuntu24.04-r5 was cut (2026-12-09T02:00:57Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 949f45d0deb5, dated 2026-12-01T06:29:13Z (source.commit_epoch).",
     "commit": "949f45d0deb5a2d16631e8b4cf1c3e0ac25a8b05",
     "source_date_epoch_basis": "release-cut",
     "commit_epoch": 1796106553

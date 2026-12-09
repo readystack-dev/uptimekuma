@@ -32,7 +32,7 @@
     }
   ],
   "build_method": "source-rebuild-node",
-  "chain_id": 1488,
+  "chain_id": 1513,
   "dep_bumps": [
     {
       "module": "@azure/msal-node",
@@ -98,6 +98,11 @@
       "module": "ws",
       "to": "8.23.0",
       "why": "verdict: ws None -> 8.23.0"
+    },
+    {
+      "module": "mongodb",
+      "to": "7.8.0",
+      "why": "GHSA-qmhq-mh7j-xr7c: mongodb 4.17.2 -> 7.8.0"
     }
   ],
   "expected_residuals": [],
@@ -157,9 +162,9 @@
       "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD": "1",
       "PUPPETEER_SKIP_DOWNLOAD": "1"
     },
-    "source_date_epoch": 1796464847,
+    "source_date_epoch": 1796781657,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 2.5.13-CE-ubuntu24.04-r4 was cut (2026-12-05T10:00:47Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 949f45d0deb5, dated 2026-12-01T06:29:13Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 2.5.13-CE-ubuntu24.04-r5 was cut (2026-12-09T02:00:57Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 949f45d0deb5, dated 2026-12-01T06:29:13Z (source.commit_epoch)."
   },
   "version": "2.5.13"
 }
